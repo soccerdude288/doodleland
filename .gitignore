@@ -1,0 +1,28 @@
+.DS_Store
+*.log
+
+# Xcode and Swift
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.xcresult
+*.xcarchive
+*.ipa
+
+# Local signing settings
+Doodleland/Config/Local.xcconfig
+*.p8
+*.p12
+*.mobileprovision
+
+# Editors and agents
+.idea/
+.vscode/
+AGENTS.md
+CLAUDE.md
+.claude/
+.agents/
+.scratch/
+.superpowers/
+.playwright-mcp/
